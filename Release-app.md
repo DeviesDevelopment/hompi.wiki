@@ -15,3 +15,7 @@ Build .aab bundle:
     flutter build appbundle --release
 
 Upload it to https://play.google.com/console
+
+## iOS
+(Full instructions here: https://flutter.dev/docs/deployment/ios)
+
