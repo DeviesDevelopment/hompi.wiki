@@ -1,5 +1,5 @@
 ## Android
-(Full instructions here: https://flutter.dev/docs/deployment/android)
+_(Full instructions here: https://flutter.dev/docs/deployment/android)_
 
 Get hold of the the `key.jks` file. Then add the following content to `android/key.properties`:
 
@@ -17,5 +17,9 @@ Build .aab bundle:
 Upload it to https://play.google.com/console
 
 ## iOS
-(Full instructions here: https://flutter.dev/docs/deployment/ios)
+_(Full instructions here: https://flutter.dev/docs/deployment/ios)_
+
+Produce build artifact:
+
+Run `flutter build ipa` or open `Runner.xcworkspace` in Xcode and select **Product > Archive**.
 
