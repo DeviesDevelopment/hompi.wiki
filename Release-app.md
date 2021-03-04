@@ -1,4 +1,5 @@
 ## Android
+Full instructions here: https://flutter.dev/docs/deployment/android
 
 Get hold of the the `key.jks` file. Then add the following content to `android/key.properties`:
 
