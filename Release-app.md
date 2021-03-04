@@ -1,0 +1,16 @@
+## Android
+
+Get hold of the the `key.jks` file. Then add the following content to `android/key.properties`:
+
+    storePassword=<password from previous step>
+    keyPassword=<password from previous step>
+    keyAlias=key
+    storeFile=<location of the key store file, such as /Users/<user name>/key.jks>
+
+Remember to bump build number in `pubspec.yaml`.
+
+Build .aab bundle:
+
+    flutter build appbundle --release
+
+Upload it to https://play.google.com/console
