@@ -23,3 +23,4 @@ Produce build artifact:
 
 Run `flutter build ipa` or open `Runner.xcworkspace` in Xcode and select **Product > Archive**.
 
+Submit for review or publish to TestFlight at https://appstoreconnect.apple.com
