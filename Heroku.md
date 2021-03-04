@@ -14,6 +14,10 @@ Then we added a database:
 
     heroku access:add --app=hompi-backend <email>
 
-## Show environment variables
+## Environment variables
+
+We have manually added the following environment variables: `DJANGO_SUPERUSER_EMAIL`, `DJANGO_SUPERUSER_PASSWORD` and `DJANGO_SUPERUSER_USERNAME`.
+
+### Show environment variables
 
     heroku config --app=hompi-backend
