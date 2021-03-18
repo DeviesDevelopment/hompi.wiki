@@ -12,6 +12,7 @@ Remember to bump build number in `pubspec.yaml`.
 
 Build .aab bundle:
 
+    cd frontend/hompi
     flutter build appbundle --release
 
 Upload it to https://play.google.com/console
